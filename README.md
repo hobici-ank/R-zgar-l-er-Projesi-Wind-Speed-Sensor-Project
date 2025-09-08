@@ -32,7 +32,7 @@ A protective cap shields the mechanism from rain, snow, and other weather condit
 - 3.3V sistemlerde gerilim bölücü ile kullanım mümkün / Voltage divider allows use with 3.3V systems
 
 ## Bağlantı Şeması / Wiring Diagram
-![Bağlantı Şeması / Wiring Diagram](link-to-your-image-here)
+![Bağlantı Şeması / Wiring Diagram] https://github.com/hobici-ank/Ruzgar-Olcer-Wind-Speed-Sensor/raw/main/ruzgar_olcer_sensor_devresi.png
 
 ## Proje Videosu / Project Video
-[YouTube'da İzle / Watch on YouTube](link-to-your-youtube-video)
+[YouTube'da İzle / Watch on YouTube] https://www.youtube.com/watch?v=5ES16VFfN74
